@@ -144,8 +144,10 @@ Para saber quanto essa máquina aguenta, fiz um workflow de **teste de carga**: 
 
 O que mais me surpreendeu no projeto foi quanto uma única decisão, a de **manter física e regras num core determinístico e compartilhado**, simplificou todo o resto: modo online, modo offline, bot, replay no painel, validação de partidas, o desafio diário e os campos da Rota do Brasil são todos o mesmo simulador, usado de jeitos diferentes.
 
-O Peteleco Cards já pode ser jogado **de graça no navegador**, e a versão Android está em teste fechado na Play Store:
+O Peteleco Cards pode ser jogado **de graça no navegador** ou no **Android**:
 
 🔗 **[petelecocards.com.br](https://petelecocards.com.br)**
 
-Tem também os vídeos curtos no **[YouTube @petelecocards](https://www.youtube.com/@petelecocards)** e no **[TikTok @petelecocards](https://www.tiktok.com/@petelecocards)**, e um **[Discord](https://discord.gg/uUTEYqnnAj)** onde a galera posta o código da sala para jogar online. Se jogar, me conta qual carta você mais usou, ou o que te fez perder para o computador no Difícil. Isso ajuda muito no balanceamento.
+📱 **[Peteleco Cards na Google Play](https://play.google.com/store/apps/details?id=com.prancheta.peteleco)**
+
+Se jogar, me conta qual carta você mais usou, ou o que te fez perder para o computador no Difícil. Isso ajuda muito no balanceamento.
