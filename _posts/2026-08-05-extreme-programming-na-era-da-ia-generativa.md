@@ -2,7 +2,9 @@
 layout: single
 title: "Extreme Programming (XP) na Era da IA Generativa: Levando os Princípios ao Extremo Real"
 author: Sávio Santos
-excerpt: "Como as IAs generativas e assistentes de código resgata ram os princípios do Extreme Programming (XP), eliminando o custo da iteração e tornando o desenvolvimento ágil verdadeiramente extremo."
+excerpt: "Como as IAs generativas e assistentes de código resgataram os princípios do Extreme Programming (XP), eliminando o custo da iteração e tornando o desenvolvimento ágil verdadeiramente extremo."
+header:
+  teaser: /images/covers/xp-ia-generativa.jpg
 ---
 
 Nos anos 90, Kent Beck apresentou o **Extreme Programming (XP)** com uma premissa simples, porém radical: *"Se uma prática de engenharia é boa, vamos levá-la ao extremo"*. Se testar o código é bom, testamos o tempo todo (TDD). Se fazer revisão de código é boa, revisamos o tempo todo (Pair Programming). Se integração contínua é boa, integramos várias vezes ao dia.

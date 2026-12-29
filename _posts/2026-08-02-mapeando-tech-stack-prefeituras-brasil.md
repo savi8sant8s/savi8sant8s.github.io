@@ -3,6 +3,8 @@ layout: single
 title: "Mapeando a Tech Stack de 5.571 Prefeituras do Brasil: Um Estudo com Python e Async I/O"
 author: Sávio Santos
 excerpt: "Analisamos mais de 5.500 sites de prefeituras brasileiras para descobrir quais linguagens, CMS, servidores web e frameworks dominam a gestão pública municipal."
+header:
+  teaser: /images/covers/tech-stack-prefeituras.jpg
 ---
 
 Você já parou para pensar em qual tecnologia roda nos sites dos municípios do Brasil? Seja para emitir uma nota fiscal, consultar o Diário Oficial ou acessar o Portal da Transparência, milhões de cidadãos interagem diariamente com a infraestrutura tecnológica das prefeituras.

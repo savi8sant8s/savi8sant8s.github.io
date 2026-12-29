@@ -3,6 +3,8 @@ layout: single
 title: "Você realmente precisa de um LLM para processar uma planilha ou um JSON?"
 author: Sávio Santos
 excerpt: "Por que terceirizar o processamento de dados estruturados e semi-estruturados para LLMs é ineficiente e como combinar motores determinísticos (DuckDB, JSONata) para obter 100% de precisão com custo reduzido."
+header:
+  teaser: /images/covers/llm-planilha-json.jpg
 ---
 
 Nos últimos anos, com a popularização dos Grandes Modelos de Linguagem (LLMs), vimos uma corrida para resolver qualquer problema de software jogando prompts na tela. Se o documento é um PDF não estruturado, um contrato escaneado ou uma transcrição de áudio, o LLM é fantástico e insubstituível. 
